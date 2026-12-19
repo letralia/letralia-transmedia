@@ -59,6 +59,7 @@ td.nom .mini { color: var(--gris); }
 .uni-g .eje text { font-size: 11px; fill: var(--gris); }
 .uni-g .eje line { stroke: #d9d9d9; stroke-dasharray: 2 3; }
 .uni-g .hilo { fill: none; stroke: var(--p); stroke-opacity: 0.38; stroke-width: 1.5; transition: stroke-opacity 0.15s; }
+.uni-g .hilo.dud { stroke-dasharray: 4 4; }
 .uni-g .nodo { fill: var(--p); stroke: #000; stroke-opacity: 0.55; stroke-width: 0.8; cursor: pointer; transition: opacity 0.15s; }
 .uni-g .nodo.fuera { fill: #fff; stroke: var(--p); stroke-opacity: 1; stroke-width: 2.4; }
 .uni-g .nodo.nd { stroke-dasharray: 2 2; }
